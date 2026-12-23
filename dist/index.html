@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Сарайшық: Жайық бойындағы қала</title>
+<meta name="theme-color" content="#101f26"><meta name="description" content="XIV ғасырдың соңындағы Сарайшықтың бір бөлігін аралап, тарихи деректерді зертте.">
+<link rel="icon" href="./seal.svg"><link rel="stylesheet" href="./style.css?v=river4"></head><body>
+<main id="world" aria-label="Сарайшық">
+<div id="sky" aria-hidden="true"><canvas id="clouds"></canvas><i class="sun"></i></div>
+<canvas id="city" aria-label="Сарайшықтың үш өлшемді көрінісі"></canvas><div id="vignette"></div>
+<nav id="tools" aria-label="Мәзір"><button id="sound" class="round"></button><button class="round" id="lang">RU</button><button id="help" class="round"></button><button id="full" class="round"></button></nav>
+<section id="welcome">
+ <div id="mark"><span id="emblem"></span><span id="brandline"></span></div>
+ <div class="intro">
+  <div class="over"><i class="rule"></i><span id="introTag"></span></div>
+  <h1><span id="title">Сарайшық</span><span id="subtitle">Жайық бойындағы қала</span></h1>
+  <div id="trim"></div>
+  <div class="introactions"><button class="primary" id="start"></button><button class="glass" id="readFirst"></button></div>
+  <span id="resume"></span>
+ </div>
+ <button class="skip" id="skip"></button><span id="postcard"></span>
+</section>
+<section id="hud" hidden>
+ <button id="assignment"><span id="rose"></span><span class="task"><span class="over" id="missionLabel"></span><strong id="mission"></strong><small id="distance"></small></span></button>
+ <div id="markers"></div>
+ <div id="prox" hidden><span id="proxName"></span><button id="interact" class="primary"></button></div>
+ <div id="pad" aria-label="Жүру"><button data-move="u" aria-label="Алға"></button><button data-move="l" aria-label="Солға"></button><button data-move="d" aria-label="Артқа"></button><button data-move="r" aria-label="Оңға"></button></div>
+ <div id="bottom"><button id="mapBtn"><span></span><b id="mLabel"></b></button><button id="bookBtn"><span></span><b id="jLabel"></b><em id="count">0/6</em></button></div>
+ <div id="moveHelp"></div>
+</section>
+<section id="examine" hidden>
+ <button class="round" id="leave"></button>
+ <div class="focusheading"><div class="over" id="phase"></div><h2 id="place"></h2></div>
+ <button id="spotlight" class="lens"></button><button id="other" class="lens"></button>
+ <div class="observe"><p id="questionTip"></p><button id="ask" class="primary" hidden></button></div>
+</section>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="modal"><div class="modalwrap"><header class="mheader"><div><div class="over" id="kicker"></div><h2 id="mtitle"></h2></div><button id="close" class="round" aria-label="Жабу"></button></header><div id="content"></div></div></dialog>
+<div id="error" hidden></div><noscript>Ойын үшін JavaScript қажет.</noscript>
+</main>
+<script type="module" src="./app.js?v=river4"></script></body></html>

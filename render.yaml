@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: saraishyq-xiv
+    runtime: static
+    buildCommand: "sh verify.sh"
+    staticPublishPath: ./dist
+    autoDeployTrigger: "off"
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
